@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='my.css' rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <title>Slider</title>
+</head>
+<body>
+    <div class="container">
+        <div class="wrap">
+            <div class="titles">
+                <a href="#" onclick=setEntity(0) class="name">ROSTOV-ON-DON. ADMIRAL</a>
+                <a href="#" onclick=setEntity(1) class="name">SOCHI THIEVES</a>
+                <a href="#" onclick=setEntity(2) class="name">ROSTOV-ON-DON PATRIOTIC</a>
+            </div>
+            <div class="description">
+                <strong class="description-name">COMPLETED PROJECTS</strong>
+                <b class="strikethrough">-------------------</b>
+                <p>Only a small part of the work performed by our company is presented on the site. For 14 years on in the construction<br> 
+market we have made happy more than 1000 families</p>
+                <div class="value">CITY:<p class="city"></p></div>
+                <div class="value">APARTMENT AREA:<p class="area"></p></div>
+                <div class="value">REPAIR TIME:<p class="rep_time"></p></div>
+                <div class="value">REPAIR COST:<p class="rep_cost"></p></div>
+                <div class="prev">&larr;</div>
+                <button type="button" onclick=setEntity(0) class="bt">.</button>
+                <button type="button" onclick=setEntity(1) class="bt">.</button>
+                <button type="button" onclick=setEntity(2) class="bt">.</button>
+                <div class="next">&rarr;</div>
+            </div>    
+            <div class="image"></div>
+        </div>
+    </div>
+    <script src="slider.js">
+    </script>
+</body>
+</html>

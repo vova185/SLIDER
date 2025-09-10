@@ -1,0 +1,88 @@
+.container {
+  display: flex;
+  background-color: #131313;
+}
+
+.wrap {
+  display: flex;
+  margin: 107px 134px;
+  flex-wrap: wrap;
+  background-color: #131313;
+}
+
+.titles {
+  display: flex;
+  justify-content: space-between;
+  width: 650px;
+  height: 24px;
+  margin-left: 599px;
+}
+
+.name {
+  font-family: 'Yeseva one', serif;
+  font-size: 14px;
+  color: #E3B873;
+}
+
+.description {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2%;
+  width: 442px;
+  height: 390px;
+  margin-top: 55px;
+}
+
+.description-name {
+  display: flex;
+  flex-wrap: wrap;
+  width: 174px;
+  height: 66px;
+  font-family: 'Yeseva one', serif;
+  font-size: 27px;
+  color: #E3B873;
+}
+
+.strikethrough {
+  text-decoration-line: line-through;
+  color: #E3B873;
+  margin-top: 38px;
+}
+
+.next, .prev {
+  font-size: 50px;
+  margin: 65px 10px auto 10px;
+  color: #ffffff;
+  cursor: pointer;
+} 
+
+p {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.value {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  width: 48%;
+  font-family: 'Yeseva one', serif;
+  font-size: 22px;
+  color: #E3B873;
+}
+
+.bt {
+  width: 1px;
+  height: 15px;
+  border-radius: 50%;
+  margin: 88px 10px auto 10px;
+  cursor: pointer;
+}
+
+.image {
+  width: 679px;
+  height: 482.38px;
+  margin-top: 55px;
+  margin-left: 126px;
+}
